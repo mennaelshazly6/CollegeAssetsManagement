@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CollegeAssets.API/CollegeAssets.API.csproj" />
+  <Project Path="CollegeAssets.Application/CollegeAssets.Application.csproj" />
+  <Project Path="CollegeAssets.Core/CollegeAssets.Core.csproj" />
+  <Project Path="CollegeAssets.Infrastructure/CollegeAssets.Infrastructure.csproj" />
+</Solution>
